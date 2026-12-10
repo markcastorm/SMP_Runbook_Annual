@@ -1,0 +1,1130 @@
+{
+  "failed": {
+    "2014-01": {
+      "attempts": 2,
+      "error": "Anchor found on page 3 but no table with forecast-period columns follows it",
+      "failed_at": "2026-12-10 12:57:59",
+      "label": "January 2014",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2014/mp_January_result.pdf"
+    },
+    "2014-03": {
+      "attempts": 2,
+      "error": "Anchor found on page 3 but no table with forecast-period columns follows it",
+      "failed_at": "2026-12-10 12:58:23",
+      "label": "March 2014",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2014/mp_March_result.pdf"
+    },
+    "2014-04": {
+      "attempts": 2,
+      "error": "Anchor found on page 3 but no table with forecast-period columns follows it",
+      "failed_at": "2026-12-10 12:58:44",
+      "label": "April 2014",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2014/mp_April_result.pdf"
+    },
+    "2014-06": {
+      "attempts": 2,
+      "error": "Anchor found on page 3 but no table with forecast-period columns follows it",
+      "failed_at": "2026-12-10 12:58:49",
+      "label": "June 2014",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2014/mp_June_result.pdf"
+    },
+    "2014-07": {
+      "attempts": 2,
+      "error": "Anchor found on page 3 but no table with forecast-period columns follows it",
+      "failed_at": "2026-12-10 12:59:04",
+      "label": "July 2014",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2014/mp_July_result.pdf"
+    }
+  },
+  "last_release": "2026-10",
+  "no_data": {
+    "2014-09": {
+      "checked_at": "2026-12-10 12:34:10",
+      "label": "September 2014",
+      "pdf": "downloads\\20261210_123017\\2014-09\\mp_September_result.pdf",
+      "reason": "target table found on page(s) [3, 4] but it has no year columns (last columns: 2016 H2, 2017 H1, 2017 H2, 2018 H1)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2014/mp_September_result.pdf"
+    },
+    "2014-10": {
+      "checked_at": "2026-12-10 12:34:25",
+      "label": "October 2014",
+      "pdf": "downloads\\20261210_123017\\2014-10\\mp_October_result.pdf",
+      "reason": "target table found on page(s) [3, 4] but it has no year columns (last columns: 2016 H2, 2017 H1, 2017 H2, 2018 H1)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2014/mp_October_result.pdf"
+    },
+    "2014-12": {
+      "checked_at": "2026-12-10 12:34:39",
+      "label": "December 2014",
+      "pdf": "downloads\\20261210_123017\\2014-12\\mp_December_result.pdf",
+      "reason": "target table found on page(s) [3, 4] but it has no year columns (last columns: 2016 H2, 2017 H1, 2017 H2, 2018 H1)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2014/mp_December_result.pdf"
+    },
+    "2015-01": {
+      "checked_at": "2026-12-10 12:34:52",
+      "label": "January 2015",
+      "pdf": "downloads\\20261210_123017\\2015-01\\mp-January-result.pdf",
+      "reason": "target table found on page(s) [4] but it has no year columns (last columns: 2017 H1, 2017 H2, 2018 H1, 2018 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2015/mp-January-result.pdf"
+    },
+    "2015-03": {
+      "checked_at": "2026-12-10 12:35:04",
+      "label": "March 2015",
+      "pdf": "downloads\\20261210_123017\\2015-03\\mp-March-result.pdf",
+      "reason": "target table found on page(s) [4, 5] but it has no year columns (last columns: 2017 H1, 2017 H2, 2018 H1, 2018 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2015/mp-March-result.pdf"
+    },
+    "2015-04": {
+      "checked_at": "2026-12-10 12:35:19",
+      "label": "April 2015",
+      "pdf": "downloads\\20261210_123017\\2015-04\\mp-April-result.pdf",
+      "reason": "target table found on page(s) [4] but it has no year columns (last columns: 2017 H1, 2017 H2, 2018 H1, 2018 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2015/mp-April-result.pdf"
+    },
+    "2015-06": {
+      "checked_at": "2026-12-10 12:35:32",
+      "label": "June 2015",
+      "pdf": "downloads\\20261210_123017\\2015-06\\mp-June-result.pdf",
+      "reason": "target table found on page(s) [5] but it has no year columns (last columns: 2017 H1, 2017 H2, 2018 H1, 2018 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2015/mp-June-result.pdf"
+    },
+    "2015-07": {
+      "checked_at": "2026-12-10 12:35:47",
+      "label": "July 2015",
+      "pdf": "downloads\\20261210_123017\\2015-07\\mp-July-result.pdf",
+      "reason": "target table found on page(s) [4] but it has no year columns (last columns: 2017 H1, 2017 H2, 2018 H1, 2018 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2015/mp-July-result.pdf"
+    },
+    "2015-09": {
+      "checked_at": "2026-12-10 12:36:00",
+      "label": "September 2015",
+      "pdf": "downloads\\20261210_123017\\2015-09\\mp-sep-result.pdf",
+      "reason": "target table found on page(s) [6] but it has no year columns (last columns: 2017 Q2, 2017 H2, 2018 H1, 2018 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2015/mp-sep-result.pdf"
+    },
+    "2015-10": {
+      "checked_at": "2026-12-10 12:36:13",
+      "label": "October 2015",
+      "pdf": "downloads\\20261210_123017\\2015-10\\mp-oct-result.pdf",
+      "reason": "target table found on page(s) [5] but it has no year columns (last columns: 2017 Q2, 2017 H2, 2018 H1, 2018 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2015/mp-oct-result.pdf?la=en&hash=2BA7C4F988BC70D75C8A50B5BA6C8149"
+    },
+    "2015-12": {
+      "checked_at": "2026-12-10 12:36:25",
+      "label": "December 2015",
+      "pdf": "downloads\\20261210_123017\\2015-12\\mp-Dec-2015-results.pdf",
+      "reason": "target table found on page(s) [5] but it has no year columns (last columns: 2017 Q3, 2017 Q4, 2018 H1, 2018 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2015/mp-Dec-2015-results.pdf"
+    },
+    "2016-01": {
+      "checked_at": "2026-12-10 12:36:39",
+      "label": "January 2016",
+      "pdf": "downloads\\20261210_123017\\2016-01\\jan-results-mp.pdf",
+      "reason": "target table found on page(s) [3, 4] but it has no year columns (last columns: 2017 Q3, 2017 Q4, 2018 H1, 2018 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2016/jan-results-mp.pdf"
+    },
+    "2016-03": {
+      "checked_at": "2026-12-10 12:36:52",
+      "label": "March 2016",
+      "pdf": "downloads\\20261210_123017\\2016-03\\mar-results-mp.pdf",
+      "reason": "target table found on page(s) [4] but it has no year columns (last columns: 2017 Q4, 2018 H1, 2018 H2, 2019 H1)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2016/mar-results-mp.pdf"
+    },
+    "2016-04": {
+      "checked_at": "2026-12-10 12:37:04",
+      "label": "April 2016",
+      "pdf": "downloads\\20261210_123017\\2016-04\\apr-results-mp.pdf",
+      "reason": "target table found on page(s) [3] but it has no year columns (last columns: 2017 Q4, 2018 H1, 2018 H2, 2019 H1)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2016/apr-results-mp.pdf"
+    },
+    "2016-06": {
+      "checked_at": "2026-12-10 12:37:17",
+      "label": "June 2016",
+      "pdf": "downloads\\20261210_123017\\2016-06\\jun-results-mp.pdf",
+      "reason": "target table found on page(s) [4] but it has no year columns (last columns: 2017 Q4, 2018 H1, 2018 H2, 2019 H1)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2016/jun-results-mp.pdf"
+    },
+    "2016-07": {
+      "checked_at": "2026-12-10 12:37:29",
+      "label": "July 2016",
+      "pdf": "downloads\\20261210_123017\\2016-07\\jul-results-mp.pdf",
+      "reason": "target table found on page(s) [3] but it has no year columns (last columns: 2018 H1, 2018 H2, 2019 H1, 2019 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2016/jul-results-mp.pdf"
+    },
+    "2016-09": {
+      "checked_at": "2026-12-10 12:37:41",
+      "label": "September 2016",
+      "pdf": "downloads\\20261210_123017\\2016-09\\sep-results-mp.pdf",
+      "reason": "target table found on page(s) [4] but it has no year columns (last columns: 2018 Q2, 2018 H2, 2019 H1, 2019 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2016/sep-results-mp.pdf"
+    },
+    "2016-11": {
+      "checked_at": "2026-12-10 12:37:55",
+      "label": "November 2016",
+      "pdf": "downloads\\20261210_123017\\2016-11\\Nov-2016-SMP-Results.pdf",
+      "reason": "target table found on page(s) [3] but it has no year columns (last columns: 2018 Q2, 2018 H2, 2019 H1, 2019 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2016/Nov-2016-SMP-Results.pdf"
+    },
+    "2016-12": {
+      "checked_at": "2026-12-10 12:38:16",
+      "label": "December 2016",
+      "pdf": "downloads\\20261210_123017\\2016-12\\Dec-2016-Flash-SMP-Results-Public-Release.pdf",
+      "reason": "target table found on page(s) [4] but it has no year columns (last columns: 2018 Q3, 2018 Q4, 2019 H1, 2019 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2016/Dec-2016-Flash-SMP-Results-Public-Release.pdf"
+    },
+    "2017-01": {
+      "checked_at": "2026-12-10 12:38:31",
+      "label": "January 2017",
+      "pdf": "downloads\\20261210_123017\\2017-01\\Jan-2017-SMP-Results-Public-Release.pdf",
+      "reason": "target table found on page(s) [5] but it has no year columns (last columns: 2018 Q3, 2018 Q4, 2019 H1, 2019 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2017/Jan-2017-SMP-Results-Public-Release.pdf"
+    },
+    "2017-03": {
+      "checked_at": "2026-12-10 12:38:45",
+      "label": "March 2017",
+      "pdf": "downloads\\20261210_123017\\2017-03\\Mar-2017-SMP-Results-Public-Release.pdf",
+      "reason": "target table found on page(s) [5] but it has no year columns (last columns: 2018 Q4, 2019 Q1, 2019 Q2, 2019 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2017/Mar-2017-SMP-Results-Public-Release.pdf"
+    },
+    "2017-05": {
+      "checked_at": "2026-12-10 12:38:57",
+      "label": "May 2017",
+      "pdf": "downloads\\20261210_123017\\2017-05\\may-2017-SMP-Results-Public-Release.pdf",
+      "reason": "target table found on page(s) [4] but it has no year columns (last columns: 2018 Q4, 2019 Q1, 2019 Q2, 2019 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2017/may-2017-SMP-Results-Public-Release.pdf"
+    },
+    "2017-06": {
+      "checked_at": "2026-12-10 12:39:10",
+      "label": "June 2017",
+      "pdf": "downloads\\20261210_123017\\2017-06\\jun-2017-smp-results.pdf",
+      "reason": "target table found on page(s) [5] but it has no year columns (last columns: 2019 Q1, 2019 Q2, 2019 Q3, 2019 Q4)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2017/jun-2017-smp-results.pdf"
+    },
+    "2017-07": {
+      "checked_at": "2026-12-10 12:39:22",
+      "label": "July 2017",
+      "pdf": "downloads\\20261210_123017\\2017-07\\jul-2017-smp-results.pdf",
+      "reason": "target table found on page(s) [4] but it has no year columns (last columns: 2019 Q1, 2019 Q2, 2019 Q3, 2019 Q4)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2017/jul-2017-smp-results.pdf"
+    },
+    "2017-09": {
+      "checked_at": "2026-12-10 12:39:37",
+      "label": "September 2017",
+      "pdf": "downloads\\20261210_123017\\2017-09\\sep-2017-smp-results.pdf",
+      "reason": "target table found on page(s) [5] but it has no year columns (last columns: 2019 Q3, 2019 Q4, 2020 H1, 2020 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2017/sep-2017-smp-results.pdf"
+    },
+    "2017-10": {
+      "checked_at": "2026-12-10 12:39:51",
+      "label": "October 2017",
+      "pdf": "downloads\\20261210_123017\\2017-10\\oct-nov-2017-smp-results.pdf",
+      "reason": "target table found on page(s) [4] but it has no year columns (last columns: 2019 Q3, 2019 Q4, 2020 H1, 2020 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2017/oct-nov-2017-smp-results.pdf"
+    },
+    "2017-12": {
+      "checked_at": "2026-12-10 12:40:03",
+      "label": "December 2017",
+      "pdf": "downloads\\20261210_123017\\2017-12\\dec-2017-smp-results.pdf",
+      "reason": "target table found on page(s) [5] but it has no year columns (last columns: 2019 Q3, 2019 Q4, 2020 H1, 2020 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2017/dec-2017-smp-results.pdf"
+    },
+    "2018-01": {
+      "checked_at": "2026-12-10 12:40:17",
+      "label": "January 2018",
+      "pdf": "downloads\\20261210_123017\\2018-01\\jan-2018-smp-results.pdf",
+      "reason": "target table found on page(s) [4] but it has no year columns (last columns: 2019 Q3, 2019 Q4, 2020 H1, 2020 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2018/jan-2018-smp-results.pdf"
+    },
+    "2018-03": {
+      "checked_at": "2026-12-10 12:40:33",
+      "label": "March 2018",
+      "pdf": "downloads\\20261210_123017\\2018-03\\mar-2018-smp-results.pdf",
+      "reason": "target table found on page(s) [4] but it has no year columns (last columns: 2019 Q4, 2020 Q1, 2020 Q2, 2020 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2018/mar-2018-smp-results.pdf"
+    },
+    "2018-05": {
+      "checked_at": "2026-12-10 12:40:48",
+      "label": "May 2018",
+      "pdf": "downloads\\20261210_123017\\2018-05\\may-2018-smp-results.pdf",
+      "reason": "target table found on page(s) [4] but it has no year columns (last columns: 2019 Q4, 2020 Q1, 2020 Q2, 2020 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2018/may-2018-smp-results.pdf"
+    },
+    "2018-06": {
+      "checked_at": "2026-12-10 12:41:02",
+      "label": "June 2018",
+      "pdf": "downloads\\20261210_123017\\2018-06\\jun-2018-smp-results.pdf",
+      "reason": "target table found on page(s) [5] but it has no year columns (last columns: 2020 Q1, 2020 Q2, 2020 Q3, 2020 Q4)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2018/jun-2018-smp-results.pdf"
+    },
+    "2018-07": {
+      "checked_at": "2026-12-10 12:41:16",
+      "label": "July 2018",
+      "pdf": "downloads\\20261210_123017\\2018-07\\jul-aug-2018-smp-results.pdf",
+      "reason": "target table found on page(s) [4] but it has no year columns (last columns: 2020 Q1, 2020 Q2, 2020 Q3, 2020 Q4)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2018/jul-aug-2018-smp-results.pdf"
+    },
+    "2018-09": {
+      "checked_at": "2026-12-10 12:41:30",
+      "label": "September 2018",
+      "pdf": "downloads\\20261210_123017\\2018-09\\sep-2018-smp-results.pdf",
+      "reason": "target table found on page(s) [5] but it has no year columns (last columns: 2020 Q3, 2020 Q4, 2021 H1, 2021 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2018/sep-2018-smp-results.pdf"
+    },
+    "2018-11": {
+      "checked_at": "2026-12-10 12:41:45",
+      "label": "November 2018",
+      "pdf": "downloads\\20261210_123017\\2018-11\\nov-2018-smp-results.pdf",
+      "reason": "target table found on page(s) [4] but it has no year columns (last columns: 2020 Q3, 2020 Q4, 2021 H1, 2021 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2018/nov-2018-smp-results.pdf"
+    },
+    "2018-12": {
+      "checked_at": "2026-12-10 12:41:58",
+      "label": "December 2018",
+      "pdf": "downloads\\20261210_123017\\2018-12\\dec-2018-smp-results.pdf",
+      "reason": "target table found on page(s) [4] but it has no year columns (last columns: 2020 Q3, 2020 Q4, 2021 H1, 2021 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2018/dec-2018-smp-results.pdf"
+    },
+    "2019-01": {
+      "checked_at": "2026-12-10 12:42:11",
+      "label": "January 2019",
+      "pdf": "downloads\\20261210_123017\\2019-01\\jan-2019-smp-results.pdf",
+      "reason": "target table found on page(s) [5] but it has no year columns (last columns: 2020 Q3, 2020 Q4, 2021 H1, 2021 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2019/jan-2019-smp-results.pdf"
+    },
+    "2019-03": {
+      "checked_at": "2026-12-10 12:42:25",
+      "label": "March 2019",
+      "pdf": "downloads\\20261210_123017\\2019-03\\mar-2019-smp-results.pdf",
+      "reason": "target table found on page(s) [5] but it has no year columns (last columns: 2020 Q4, 2021 Q1, 2021 Q2, 2021 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2019/mar-2019-smp-results.pdf"
+    },
+    "2019-04": {
+      "checked_at": "2026-12-10 12:42:40",
+      "label": "April 2019",
+      "pdf": "downloads\\20261210_123017\\2019-04\\apr-may-2019-smp-results.pdf",
+      "reason": "target table found on page(s) [4] but it has no year columns (last columns: 2020 Q4, 2021 Q1, 2021 Q2, 2021 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2019/apr-may-2019-smp-results.pdf"
+    },
+    "2019-06": {
+      "checked_at": "2026-12-10 12:42:52",
+      "label": "June 2019",
+      "pdf": "downloads\\20261210_123017\\2019-06\\jun-2019-smp-results.pdf",
+      "reason": "target table found on page(s) [5] but it has no year columns (last columns: 2021 Q1, 2021 Q2, 2021 Q3, 2021 Q4)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2019/jun-2019-smp-results.pdf"
+    },
+    "2019-07": {
+      "checked_at": "2026-12-10 12:43:05",
+      "label": "July 2019",
+      "pdf": "downloads\\20261210_123017\\2019-07\\jul-2019-smp-results.pdf",
+      "reason": "target table found on page(s) [4] but it has no year columns (last columns: 2021 Q1, 2021 Q2, 2021 Q3, 2021 Q4)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2019/jul-2019-smp-results.pdf"
+    },
+    "2019-09": {
+      "checked_at": "2026-12-10 12:43:18",
+      "label": "September 2019",
+      "pdf": "downloads\\20261210_123017\\2019-09\\sep-2019-smp-results.pdf",
+      "reason": "target table found on page(s) [5] but it has no year columns (last columns: 2021 Q3, 2021 Q4, 2022 H1, 2022 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2019/sep-2019-smp-results.pdf"
+    },
+    "2019-10": {
+      "checked_at": "2026-12-10 12:43:30",
+      "label": "October 2019",
+      "pdf": "downloads\\20261210_123017\\2019-10\\oct-2019-smp-results.pdf",
+      "reason": "target table found on page(s) [4] but it has no year columns (last columns: 2021 Q3, 2021 Q4, 2022 H1, 2022 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2019/oct-2019-smp-results.pdf"
+    },
+    "2019-12": {
+      "checked_at": "2026-12-10 12:43:42",
+      "label": "December 2019",
+      "pdf": "downloads\\20261210_123017\\2019-12\\dec-2019-smp-results.pdf",
+      "reason": "target table found on page(s) [5] but it has no year columns (last columns: 2021 Q3, 2021 Q4, 2022 H1, 2022 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2019/dec-2019-smp-results.pdf"
+    },
+    "2020-01": {
+      "checked_at": "2026-12-10 12:43:58",
+      "label": "January 2020",
+      "pdf": "downloads\\20261210_123017\\2020-01\\jan-2020-smp-results.pdf",
+      "reason": "target table found on page(s) [4] but it has no year columns (last columns: 2021 Q3, 2021 Q4, 2022 H1, 2022 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2020/jan-2020-smp-results.pdf"
+    },
+    "2020-03": {
+      "checked_at": "2026-12-10 12:44:14",
+      "label": "March 2020",
+      "pdf": "downloads\\20261210_123017\\2020-03\\mar-2020-smp-results.pdf",
+      "reason": "target table found on page(s) [5] but it has no year columns (last columns: 2021 Q4, 2022 Q1, 2022 Q2, 2022 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2020/mar-2020-smp-results.pdf"
+    },
+    "2020-04": {
+      "checked_at": "2026-12-10 12:44:30",
+      "label": "April 2020",
+      "pdf": "downloads\\20261210_123017\\2020-04\\apr-2020-smp-results.pdf",
+      "reason": "target table found on page(s) [5] but it has no year columns (last columns: 2021 Q4, 2022 Q1, 2022 Q2, 2022 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2020/apr-2020-smp-results.pdf"
+    },
+    "2020-06": {
+      "checked_at": "2026-12-10 12:44:43",
+      "label": "June 2020",
+      "pdf": "downloads\\20261210_123017\\2020-06\\jun-2020-smp-results.pdf",
+      "reason": "target table found on page(s) [5] but it has no year columns (last columns: 2022 Q1, 2022 Q2, 2022 Q3, 2022 Q4)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2020/jun-2020-smp-results.pdf"
+    },
+    "2020-07": {
+      "checked_at": "2026-12-10 12:44:55",
+      "label": "July 2020",
+      "pdf": "downloads\\20261210_123017\\2020-07\\jul-2020-smp-results.pdf",
+      "reason": "target table found on page(s) [4] but it has no year columns (last columns: 2022 Q1, 2022 Q2, 2022 Q3, 2022 Q4)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2020/jul-2020-smp-results.pdf"
+    },
+    "2020-09": {
+      "checked_at": "2026-12-10 12:45:07",
+      "label": "September 2020",
+      "pdf": "downloads\\20261210_123017\\2020-09\\sep-2020-smp-results.pdf",
+      "reason": "target table found on page(s) [5] but it has no year columns (last columns: 2022 Q3, 2022 Q4, 2023 H1, 2023 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2020/sep-2020-smp-results.pdf"
+    },
+    "2020-11": {
+      "checked_at": "2026-12-10 12:45:20",
+      "label": "November 2020",
+      "pdf": "downloads\\20261210_123017\\2020-11\\nov-2020-smp-results.pdf",
+      "reason": "target table found on page(s) [4] but it has no year columns (last columns: 2022 Q3, 2022 Q4, 2023 H1, 2023 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2020/nov-2020-smp-results.pdf"
+    },
+    "2020-12": {
+      "checked_at": "2026-12-10 12:45:34",
+      "label": "December 2020",
+      "pdf": "downloads\\20261210_123017\\2020-12\\dec-2020-smp-results.pdf",
+      "reason": "target table found on page(s) [5] but it has no year columns (last columns: 2022 Q3, 2022 Q4, 2023 H1, 2023 H2)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2020/dec-2020-smp-results.pdf"
+    },
+    "2021-01": {
+      "checked_at": "2026-12-10 12:45:46",
+      "label": "January 2021",
+      "pdf": "downloads\\20261210_123017\\2021-01\\jan-2021-smp-results.pdf",
+      "reason": "target table found on page(s) [4] but it has no year columns (last columns: 2023 Q1, 2023 Q2, 2023 Q3, 2023 Q4)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2021/jan-2021-smp-results.pdf"
+    }
+  },
+  "processed": {
+    "2021-03": {
+      "label": "March 2021",
+      "last_release_date": "2021-04-08T10:00:00",
+      "located_by": "question",
+      "method": "text",
+      "output": "output\\20261210_123017\\2021-03\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2021-03\\mar-2021-smp-results.pdf",
+      "processed_at": "2026-12-10 12:45:57",
+      "received_by": "2021-03-08",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2021/mar-2021-smp-results.pdf",
+      "years": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ]
+    },
+    "2021-04": {
+      "label": "April 2021",
+      "last_release_date": "2021-05-19T10:00:00",
+      "located_by": "question",
+      "method": "text",
+      "output": "output\\20261210_123017\\2021-04\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2021-04\\apr-2021-smp-results.pdf",
+      "processed_at": "2026-12-10 12:46:12",
+      "received_by": "2021-04-19",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2021/apr-2021-smp-results.pdf",
+      "years": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ]
+    },
+    "2021-06": {
+      "label": "June 2021",
+      "last_release_date": "2021-07-07T10:00:00",
+      "located_by": "question",
+      "method": "text",
+      "output": "output\\20261210_123017\\2021-06\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2021-06\\jun-2021-smp-results.pdf",
+      "processed_at": "2026-12-10 12:46:23",
+      "received_by": "2021-06-07",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2021/jun-2021-smp-results.pdf",
+      "years": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ]
+    },
+    "2021-07": {
+      "label": "July 2021",
+      "last_release_date": "2021-08-19T10:00:00",
+      "located_by": "question",
+      "method": "text",
+      "output": "output\\20261210_123017\\2021-07\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2021-07\\jul-2021-smp-results.pdf",
+      "processed_at": "2026-12-10 12:46:37",
+      "received_by": "2021-07-19",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2021/jul-2021-smp-results.pdf",
+      "years": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ]
+    },
+    "2021-09": {
+      "label": "September 2021",
+      "last_release_date": "2021-10-13T10:00:00",
+      "located_by": "question",
+      "method": "text",
+      "output": "output\\20261210_123017\\2021-09\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2021-09\\sep-2021-smp-results.pdf",
+      "processed_at": "2026-12-10 12:46:48",
+      "received_by": "2021-09-13",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2021/sep-2021-smp-results.pdf",
+      "years": [
+        "2025",
+        "2026",
+        "2027",
+        "2028"
+      ]
+    },
+    "2021-11": {
+      "label": "November 2021",
+      "last_release_date": "2021-11-25T10:00:00",
+      "located_by": "question",
+      "method": "text",
+      "output": "output\\20261210_123017\\2021-11\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2021-11\\nov-2021-smp-results.pdf",
+      "processed_at": "2026-12-10 12:47:00",
+      "received_by": "2021-10-25",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2021/nov-2021-smp-results.pdf",
+      "years": [
+        "2025",
+        "2026",
+        "2027",
+        "2028"
+      ]
+    },
+    "2021-12": {
+      "label": "December 2021",
+      "last_release_date": "2022-01-06T10:00:00",
+      "located_by": "question",
+      "method": "text",
+      "output": "output\\20261210_123017\\2021-12\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2021-12\\dec-2021-smp-results.pdf",
+      "processed_at": "2026-12-10 12:47:11",
+      "received_by": "2021-12-06",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2021/dec-2021-smp-results.pdf",
+      "years": [
+        "2025",
+        "2026",
+        "2027",
+        "2028"
+      ]
+    },
+    "2022-01": {
+      "label": "January 2022",
+      "last_release_date": "2022-02-18T10:00:00",
+      "located_by": "question",
+      "method": "text",
+      "output": "output\\20261210_123017\\2022-01\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2022-01\\jan-2022-smp-results.pdf",
+      "processed_at": "2026-12-10 12:47:23",
+      "received_by": "2022-01-18",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2022/jan-2022-smp-results.pdf",
+      "years": [
+        "2025",
+        "2026",
+        "2027",
+        "2028"
+      ]
+    },
+    "2022-03": {
+      "label": "March 2022",
+      "last_release_date": "2022-04-07T10:00:00",
+      "located_by": "question",
+      "method": "text",
+      "output": "output\\20261210_123017\\2022-03\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2022-03\\mar-2022-smp-results.pdf",
+      "processed_at": "2026-12-10 12:47:34",
+      "received_by": "2022-03-07",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2022/mar-2022-smp-results.pdf",
+      "years": [
+        "2025",
+        "2026",
+        "2027",
+        "2028"
+      ]
+    },
+    "2022-05": {
+      "label": "May 2022",
+      "last_release_date": "2022-05-25T10:00:00",
+      "located_by": "question",
+      "method": "text",
+      "output": "output\\20261210_123017\\2022-05\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2022-05\\may-2022-smp-results.pdf",
+      "processed_at": "2026-12-10 12:47:46",
+      "received_by": "2022-04-25",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2022/may-2022-smp-results.pdf",
+      "years": [
+        "2025",
+        "2026",
+        "2027",
+        "2028"
+      ]
+    },
+    "2022-06": {
+      "label": "June 2022",
+      "last_release_date": "2022-07-06T10:00:00",
+      "located_by": "question",
+      "method": "text",
+      "output": "output\\20261210_123017\\2022-06\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2022-06\\jun-2022-smp-results.pdf",
+      "processed_at": "2026-12-10 12:47:58",
+      "received_by": "2022-06-06",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2022/jun-2022-smp-results.pdf",
+      "years": [
+        "2025",
+        "2026",
+        "2027",
+        "2028"
+      ]
+    },
+    "2022-07": {
+      "label": "July 2022",
+      "last_release_date": "2022-08-18T10:00:00",
+      "located_by": "question",
+      "method": "text",
+      "output": "output\\20261210_123017\\2022-07\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2022-07\\jul-2022-smp-results.pdf",
+      "processed_at": "2026-12-10 12:48:11",
+      "received_by": "2022-07-18",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2022/jul-2022-smp-results.pdf",
+      "years": [
+        "2025",
+        "2026",
+        "2027",
+        "2028"
+      ]
+    },
+    "2022-09": {
+      "label": "September 2022",
+      "last_release_date": "2022-10-12T10:00:00",
+      "located_by": "question",
+      "method": "text",
+      "output": "output\\20261210_123017\\2022-09\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2022-09\\sep-2022-smp-results.pdf",
+      "processed_at": "2026-12-10 12:48:28",
+      "received_by": "2022-09-12",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2022/sep-2022-smp-results.pdf",
+      "years": [
+        "2026",
+        "2027",
+        "2028",
+        "2029"
+      ]
+    },
+    "2022-11": {
+      "label": "November 2022",
+      "last_release_date": "2022-11-24T10:00:00",
+      "located_by": "question",
+      "method": "ocr",
+      "output": "output\\20261210_123017\\2022-11\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2022-11\\nov-2022-smp-results.pdf",
+      "processed_at": "2026-12-10 12:49:02",
+      "received_by": "2022-10-24",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2022/nov-2022-smp-results.pdf",
+      "years": [
+        "2026",
+        "2027",
+        "2028",
+        "2029"
+      ]
+    },
+    "2022-12": {
+      "label": "December 2022",
+      "last_release_date": "2023-01-05T10:00:00",
+      "located_by": "question",
+      "method": "ocr",
+      "output": "output\\20261210_123017\\2022-12\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2022-12\\dec-2022-smp-results.pdf",
+      "processed_at": "2026-12-10 12:49:02",
+      "received_by": "2022-12-05",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2022/dec-2022-smp-results.pdf",
+      "years": [
+        "2026",
+        "2027",
+        "2028",
+        "2029"
+      ]
+    },
+    "2023-01": {
+      "label": "January 2023",
+      "last_release_date": "2023-02-23T10:00:00",
+      "located_by": "question",
+      "method": "ocr",
+      "output": "output\\20261210_123017\\2023-01\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2023-01\\jan-feb-2023-smp-results.pdf",
+      "processed_at": "2026-12-10 12:49:21",
+      "received_by": "2023-01-23",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2023/jan-feb-2023-smp-results.pdf",
+      "years": [
+        "2026",
+        "2027",
+        "2028",
+        "2029"
+      ]
+    },
+    "2023-03": {
+      "label": "March 2023",
+      "last_release_date": "2023-04-14T10:00:00",
+      "located_by": "question",
+      "method": "ocr",
+      "output": "output\\20261210_123017\\2023-03\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2023-03\\mar-2023-smp-results.pdf",
+      "processed_at": "2026-12-10 12:49:49",
+      "received_by": "2023-03-14",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2023/mar-2023-smp-results.pdf",
+      "years": [
+        "2026",
+        "2027"
+      ]
+    },
+    "2023-05": {
+      "label": "May 2023",
+      "last_release_date": "2023-05-24T10:00:00",
+      "located_by": "question",
+      "method": "ocr",
+      "output": "output\\20261210_123017\\2023-05\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2023-05\\may-2023-smp-results.pdf",
+      "processed_at": "2026-12-10 12:50:03",
+      "received_by": "2023-04-24",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2023/may-2023-smp-results.pdf",
+      "years": [
+        "2026",
+        "2027"
+      ]
+    },
+    "2023-06": {
+      "label": "June 2023",
+      "last_release_date": "2023-07-05T10:00:00",
+      "located_by": "question",
+      "method": "ocr",
+      "output": "output\\20261210_123017\\2023-06\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2023-06\\jun-2023-smp-results.pdf",
+      "processed_at": "2026-12-10 12:50:03",
+      "received_by": "2023-06-05",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2023/jun-2023-smp-results.pdf",
+      "years": [
+        "2026",
+        "2027"
+      ]
+    },
+    "2023-07": {
+      "label": "July 2023",
+      "last_release_date": "2023-08-17T10:00:00",
+      "located_by": "question",
+      "method": "ocr",
+      "output": "output\\20261210_123017\\2023-07\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2023-07\\jul-2023-smp-results.pdf",
+      "processed_at": "2026-12-10 12:50:27",
+      "received_by": "2023-07-17",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2023/jul-2023-smp-results.pdf",
+      "years": [
+        "2026",
+        "2027"
+      ]
+    },
+    "2023-09": {
+      "label": "September 2023",
+      "last_release_date": "2023-10-11T10:00:00",
+      "located_by": "question",
+      "method": "ocr",
+      "output": "output\\20261210_123017\\2023-09\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2023-09\\sep-2023-smp-results.pdf",
+      "processed_at": "2026-12-10 12:50:40",
+      "received_by": "2023-09-11",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2023/sep-2023-smp-results.pdf",
+      "years": [
+        "2026",
+        "2027"
+      ]
+    },
+    "2023-10": {
+      "label": "October 2023",
+      "last_release_date": "2023-11-23T10:00:00",
+      "located_by": "question",
+      "method": "ocr",
+      "output": "output\\20261210_123017\\2023-10\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2023-10\\oct-2023-smp-results.pdf",
+      "processed_at": "2026-12-10 12:50:53",
+      "received_by": "2023-10-23",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2023/oct-2023-smp-results.pdf",
+      "years": [
+        "2026",
+        "2027"
+      ]
+    },
+    "2023-12": {
+      "label": "December 2023",
+      "last_release_date": "2024-01-04T10:00:00",
+      "located_by": "question",
+      "method": "ocr",
+      "output": "output\\20261210_123017\\2023-12\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2023-12\\dec-2023-smp-results.pdf",
+      "processed_at": "2026-12-10 12:51:07",
+      "received_by": "2023-12-04",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2023/dec-2023-smp-results.pdf",
+      "years": [
+        "2026",
+        "2027"
+      ]
+    },
+    "2024-01": {
+      "label": "January 2024",
+      "last_release_date": "2024-02-22T10:00:00",
+      "located_by": "question",
+      "method": "ocr",
+      "output": "output\\20261210_123017\\2024-01\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2024-01\\jan-2024-smp-results.pdf",
+      "processed_at": "2026-12-10 12:51:22",
+      "received_by": "2024-01-22",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2024/jan-2024-smp-results.pdf",
+      "years": [
+        "2027",
+        "2028"
+      ]
+    },
+    "2024-03": {
+      "label": "March 2024",
+      "last_release_date": "2024-04-11T10:00:00",
+      "located_by": "question",
+      "method": "ocr",
+      "output": "output\\20261210_123017\\2024-03\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2024-03\\mar-2024-smp-results.pdf",
+      "processed_at": "2026-12-10 12:51:35",
+      "received_by": "2024-03-11",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2024/mar-2024-smp-results.pdf",
+      "years": [
+        "2027",
+        "2028"
+      ]
+    },
+    "2024-04": {
+      "label": "April 2024",
+      "last_release_date": "2024-05-22T10:00:00",
+      "located_by": "question",
+      "method": "ocr",
+      "output": "output\\20261210_123017\\2024-04\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2024-04\\apr-may-2024-smp-results.pdf",
+      "processed_at": "2026-12-10 12:51:48",
+      "received_by": "2024-04-22",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2024/apr-may-2024-smp-results.pdf",
+      "years": [
+        "2027",
+        "2028"
+      ]
+    },
+    "2024-06": {
+      "label": "June 2024",
+      "last_release_date": "2024-07-03T10:00:00",
+      "located_by": "question",
+      "method": "ocr",
+      "output": "output\\20261210_123017\\2024-06\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2024-06\\jun-2024-smp-results.pdf",
+      "processed_at": "2026-12-10 12:52:02",
+      "received_by": "2024-06-03",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2024/jun-2024-smp-results.pdf",
+      "years": [
+        "2027",
+        "2028"
+      ]
+    },
+    "2024-07": {
+      "label": "July 2024",
+      "last_release_date": "2024-08-22T10:00:00",
+      "located_by": "question",
+      "method": "ocr",
+      "output": "output\\20261210_123017\\2024-07\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2024-07\\jul-2024-smp-results.pdf",
+      "processed_at": "2026-12-10 12:52:16",
+      "received_by": "2024-07-22",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2024/jul-2024-smp-results.pdf",
+      "years": [
+        "2027",
+        "2028"
+      ]
+    },
+    "2024-09": {
+      "label": "September 2024",
+      "last_release_date": "2024-10-09T10:00:00",
+      "located_by": "question",
+      "method": "ocr",
+      "output": "output\\20261210_123017\\2024-09\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2024-09\\sep-2024-smp-results.pdf",
+      "processed_at": "2026-12-10 12:52:29",
+      "received_by": "2024-09-09",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2024/sep-2024-smp-results.pdf",
+      "years": [
+        "2027",
+        "2028"
+      ]
+    },
+    "2024-11": {
+      "label": "November 2024",
+      "last_release_date": "2024-11-28T10:00:00",
+      "located_by": "question",
+      "method": "ocr",
+      "output": "output\\20261210_123017\\2024-11\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2024-11\\nov-2024-smp-results.pdf",
+      "processed_at": "2026-12-10 12:52:42",
+      "received_by": "2024-10-28",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2024/nov-2024-smp-results.pdf",
+      "years": [
+        "2027",
+        "2028"
+      ]
+    },
+    "2024-12": {
+      "label": "December 2024",
+      "last_release_date": "2025-01-09T10:00:00",
+      "located_by": "question",
+      "method": "ocr",
+      "output": "output\\20261210_123017\\2024-12\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2024-12\\dec-2024-smp-results.pdf",
+      "processed_at": "2026-12-10 12:52:55",
+      "received_by": "2024-12-09",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2024/dec-2024-smp-results.pdf",
+      "years": [
+        "2027",
+        "2028"
+      ]
+    },
+    "2025-01": {
+      "label": "January 2025",
+      "last_release_date": "2025-02-21T10:00:00",
+      "located_by": "question",
+      "method": "ocr",
+      "output": "output\\20261210_123017\\2025-01\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2025-01\\jan-2025-sme-results.pdf",
+      "processed_at": "2026-12-10 12:53:08",
+      "received_by": "2025-01-21",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2025/jan-2025-sme-results.pdf",
+      "years": [
+        "2028",
+        "2029"
+      ]
+    },
+    "2025-03": {
+      "label": "March 2025",
+      "last_release_date": "2025-04-10T10:00:00",
+      "located_by": "question",
+      "method": "ocr",
+      "output": "output\\20261210_123017\\2025-03\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2025-03\\mar-2025-sme-results.pdf",
+      "processed_at": "2026-12-10 12:53:20",
+      "received_by": "2025-03-10",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2025/mar-2025-sme-results.pdf",
+      "years": [
+        "2028",
+        "2029"
+      ]
+    },
+    "2025-05": {
+      "label": "May 2025",
+      "last_release_date": "2025-05-28T10:00:00",
+      "located_by": "question",
+      "method": "ocr",
+      "output": "output\\20261210_123017\\2025-05\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2025-05\\may-2025-sme-results.pdf",
+      "processed_at": "2026-12-10 12:53:34",
+      "received_by": "2025-04-28",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2025/may-2025-sme-results.pdf",
+      "years": [
+        "2028",
+        "2029"
+      ]
+    },
+    "2025-06": {
+      "label": "June 2025",
+      "last_release_date": "2025-07-09T10:00:00",
+      "located_by": "question",
+      "method": "ocr",
+      "output": "output\\20261210_123017\\2025-06\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2025-06\\jun-2025-sme-results.pdf",
+      "processed_at": "2026-12-10 12:53:47",
+      "received_by": "2025-06-09",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2025/jun-2025-sme-results.pdf",
+      "years": [
+        "2028",
+        "2029"
+      ]
+    },
+    "2025-07": {
+      "label": "July 2025",
+      "last_release_date": "2025-08-21T10:00:00",
+      "located_by": "question",
+      "method": "ocr",
+      "output": "output\\20261210_123017\\2025-07\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2025-07\\jul-2025-sme-results.pdf",
+      "processed_at": "2026-12-10 12:53:59",
+      "received_by": "2025-07-21",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2025/jul-2025-sme-results.pdf",
+      "years": [
+        "2028",
+        "2029"
+      ]
+    },
+    "2025-09": {
+      "label": "September 2025",
+      "last_release_date": "2025-10-08T10:00:00",
+      "located_by": "question",
+      "method": "ocr",
+      "output": "output\\20261210_123017\\2025-09\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2025-09\\sep-2025-sme-results.pdf",
+      "processed_at": "2026-12-10 12:54:26",
+      "received_by": "2025-09-08",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2025/sep-2025-sme-results.pdf",
+      "years": [
+        "2028",
+        "2029"
+      ]
+    },
+    "2025-10": {
+      "label": "October 2025",
+      "last_release_date": "2025-11-20T10:00:00",
+      "located_by": "question",
+      "method": "text",
+      "output": "output\\20261210_123017\\2025-10\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2025-10\\oct-2025-sme-results.pdf",
+      "processed_at": "2026-12-10 12:54:13",
+      "received_by": "2025-10-20",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2025/oct-2025-sme-results.pdf",
+      "years": [
+        "2028",
+        "2029"
+      ]
+    },
+    "2025-12": {
+      "label": "December 2025",
+      "last_release_date": "2026-01-01T10:00:00",
+      "located_by": "question",
+      "method": "text",
+      "output": "output\\20261210_123017\\2025-12\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2025-12\\dec-2025-sme-results.pdf",
+      "processed_at": "2026-12-10 12:54:26",
+      "received_by": "2025-12-01",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2025/dec-2025-sme-results.pdf",
+      "years": [
+        "2028",
+        "2029"
+      ]
+    },
+    "2026-01": {
+      "label": "January 2026",
+      "last_release_date": "2026-02-20T10:00:00",
+      "located_by": "question",
+      "method": "text",
+      "output": "output\\20261210_123017\\2026-01\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2026-01\\jan-2026-sme-results.pdf",
+      "processed_at": "2026-12-10 12:54:38",
+      "received_by": "2026-01-20",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2026/jan-2026-sme-results.pdf",
+      "years": [
+        "2029",
+        "2030"
+      ]
+    },
+    "2026-03": {
+      "label": "March 2026",
+      "last_release_date": "2026-04-09T10:00:00",
+      "located_by": "question",
+      "method": "text",
+      "output": "output\\20261210_123017\\2026-03\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2026-03\\mar-2026-sme-results.pdf",
+      "processed_at": "2026-12-10 12:54:46",
+      "received_by": "2026-03-09",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2026/mar-2026-sme-results.pdf",
+      "years": [
+        "2029",
+        "2030"
+      ]
+    },
+    "2026-04": {
+      "label": "April 2026",
+      "last_release_date": "2026-05-20T10:00:00",
+      "located_by": "question",
+      "method": "text",
+      "output": "output\\20261210_123017\\2026-04\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2026-04\\apr-2026-sme-results.pdf",
+      "processed_at": "2026-12-10 12:54:56",
+      "received_by": "2026-04-20",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2026/apr-2026-sme-results.pdf",
+      "years": [
+        "2029",
+        "2030"
+      ]
+    },
+    "2026-06": {
+      "label": "June 2026",
+      "last_release_date": "2026-07-08T10:00:00",
+      "located_by": "question",
+      "method": "text",
+      "output": "output\\20261210_123017\\2026-06\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2026-06\\jun-2026-sme-results.pdf",
+      "processed_at": "2026-12-10 12:55:06",
+      "received_by": "2026-06-08",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2026/jun-2026-sme-results.pdf",
+      "years": [
+        "2029",
+        "2030"
+      ]
+    },
+    "2026-07": {
+      "label": "July 2026",
+      "last_release_date": "2026-08-20T10:00:00",
+      "located_by": "question",
+      "method": "text",
+      "output": "output\\20261210_123017\\2026-07\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2026-07\\jul-2026-sme-results.pdf",
+      "processed_at": "2026-12-10 12:55:16",
+      "received_by": "2026-07-20",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2026/jul-2026-sme-results.pdf",
+      "years": [
+        "2029",
+        "2030"
+      ]
+    },
+    "2026-09": {
+      "label": "September 2026",
+      "last_release_date": "2026-10-08T10:00:00",
+      "located_by": "question",
+      "method": "text",
+      "output": "output\\20261210_123017\\2026-09\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2026-09\\sep-2026-sme-results.pdf",
+      "processed_at": "2026-12-10 12:55:25",
+      "received_by": "2026-09-08",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2026/sep-2026-sme-results.pdf",
+      "years": [
+        "2029",
+        "2030"
+      ]
+    },
+    "2026-10": {
+      "label": "October 2026",
+      "last_release_date": "2026-11-19T10:00:00",
+      "located_by": "question",
+      "method": "text",
+      "output": "output\\20261210_123017\\2026-10\\SMP_A_DATA_20261210.xls",
+      "pdf": "downloads\\20261210_123017\\2026-10\\oct-2026-sme-results.pdf",
+      "processed_at": "2026-12-10 12:55:26",
+      "received_by": "2026-10-19",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/survey/2026/oct-2026-sme-results.pdf",
+      "years": [
+        "2029",
+        "2030"
+      ]
+    }
+  }
+}
